@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Bag Lock
+## Notes: Alt-click a bag item to lock that one item. Gear set items can lock on their own.
+## Author: austi
+## Version: 1.1.2
+## SavedVariables: BagLockDB
+## IconTexture: Interface\AddOns\BagLock\Media\Lock
+
+Core.lua
